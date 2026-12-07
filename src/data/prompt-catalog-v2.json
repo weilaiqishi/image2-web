@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "20261130135852",
-  "generatedAt": "2026-11-30T13:58:52.031Z",
+  "catalogVersion": "20261207134955",
+  "generatedAt": "2026-12-07T13:49:55.557Z",
   "sources": [
     {
       "id": "image2-net",
@@ -12,18 +12,18 @@
       "enabledByDefault": true,
       "status": "success",
       "itemCount": 12,
-      "fetchedAt": "2026-11-30T13:58:52.031Z"
+      "fetchedAt": "2026-12-07T13:49:55.557Z"
     }
   ],
   "shards": [
     {
       "id": "catalog-0001",
       "url": "https://raw.githubusercontent.com/weilaiqishi/image2-web/main/public/prompt-catalog/catalog-0001.json",
-      "checksum": "3403a4ddb39270ad90084a626eea3b6ed23c23b590622b36bee751a9b34f16dc",
+      "checksum": "9b6dd4af66ff9bdf69f1ad8ab2f2d378ca954334b8f4e02cde1ba9d18c332ac7",
       "itemCount": 12
     }
   ],
-  "checksum": "55e8843fa022e7f215103f0f6988a24446da63044c3f1e0de3fd1d968d5e880c",
+  "checksum": "af19113d26a737cd39fb61888a871e86e21bb24c1881798001c3c1cb50cab558",
   "items": [
     {
       "id": "image2-net:cherry-blossom-garden",
